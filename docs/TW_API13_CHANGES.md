@@ -1,0 +1,52 @@
+# BOCCHI Taiwan API 13 maintenance
+
+## Lineage
+
+- Upstream: <https://github.com/OhKannaDuh/BOCCHI> (remote `upstream`, default branch `master`). The fork is remote `origin`.
+- Base: `01d22a85651f4db098b0d605cd0d5e36ee6f4393` ("BOCCHI vnav bug fix", 2025-12-07), tag `1.0.1`. At this commit `BOCCHI/BOCCHI.csproj` uses `Dalamud.NET.Sdk/13.0.0`, `net9.0-windows`, `Version` `0.0.0.1`, the `FFXIVOcelot` 1.1.1 package (which depends on `ECommons` `3.0.0.17-api13`) in Release, and lock-file restore. `BOCCHI/BOCCHI.json` declares `DalamudApiLevel` 13.
+- Evidence: the next first-parent upstream commit, `a76a34dfde1e496f6f8b1334b9ca996483097d38` ("Api 14", 2025-12-19), moves `Dalamud.NET.Sdk` from `13.0.0` to `14.0.1`, `FFXIVOcelot` from `1.1.1` to `1.1.2` and the `Ocelot` submodule from `07297de` to `2c0cf95`. Its first parent is the base.
+- Submodules: `Ocelot` (<https://github.com/OhKannaDuh/Ocelot>) at `07297de9533c41e98c0b56a91af28335726b0bba`. Only the Debug configuration builds it; Release uses the `FFXIVOcelot` package.
+- Other remotes compared: `reference` (<https://github.com/cycleapple/BOCCHI>, branch `api13-tw`, tip `4b6f54d3d89c78bd672dd5554c4f3b7bede70c23`). Its merge base with upstream is the same base commit. None of its three commits is ported: they translate the interface into Traditional Chinese, add a language selector and localized game names, rebuild Ocelot from the submodule with a translation patch, regenerate the lock file without package pruning, widen the configuration window, and raise `Version` to `1.0.1.2`. Upstream has no Taiwan or Chinese branch.
+
+## Changes
+
+- `BOCCHI/Modules/Exp/ExpTracker.cs`: adds a `ClientLanguage.TraditionalChinese` pattern for the support EXP chat message, `獲得了([\d,]+)(?:\(\+\d+%\))?點輔助職業經驗值。`, and strips thousands separators before parsing the amount. The Taiwan runtime reports `TraditionalChinese` (7), which fell through to the English pattern, so EXP per hour stayed at zero. The pattern follows the Taiwan `LogMessage` row 10953, `<if(gnum7,<sheet(ObjStr,gnum7,0)>,gstr2)>的<sheet(MKDSupportJob,lnum1,0)>獲得了<kilo(lnum2,\,)><if([lnum3==0],,\(+<num(lnum3)>%\))>點輔助職業經驗值。`; no other chat row in the Taiwan sheets contains `點輔助職業經驗值`. Other languages capture digits only, so their parsing is unchanged.
+
+## Build and package
+
+`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 injector directory. The commands pass it explicitly as `DalamudLibPath`.
+
+Build command, run from the repository root:
+
+```bash
+dotnet restore BOCCHI/BOCCHI.csproj --locked-mode -p:Configuration=Release -p:RestoreEnablePackagePruning=true "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build BOCCHI/BOCCHI.csproj -c Release --no-restore -p:RestoreEnablePackagePruning=true "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
+
+The restore needs both properties. The project references the `FFXIVOcelot` package only in Release, so a default (Debug) restore fails with NU1004 against the committed lock file. The lock file was written with package pruning on, while `RestoreEnablePackagePruning` evaluates to `false` for this project with SDK 10.0.401; without the property the locked restore fails with NU1102 on the `System.*` 4.3.0 packages that `NETStandard.Library` 1.6.1 pulls in.
+
+Last verified build: 2026-11-27, commit `c3083fbb40815a4c9e53aaaf9bd022010684e5a1`. The commit that adds this record changes no source, so its build output is the same.
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 0.0.0.1, from the base's `Version`.
+- Package: `BOCCHI/bin/Release/BOCCHI/latest.zip`.
+- `latest.zip` SHA-256: `88b498881f14d921e14b4b76ce849630aa0a4d88e5d3c195a76445f06a17bfe4`.
+
+Signature scan against the Taiwan `ffxiv_dx11.exe`: the checkout holds no byte-pattern literals. The plugin defines no hooks or `[FieldOffset]` structs of its own. Signatures inside the `ECommons` and `FFXIVOcelot` packages are not covered by the scan.
+
+## Runtime verification
+
+Confirmed in game: none.
+
+Pending in the Taiwan client:
+
+- Load and reload BOCCHI inside and outside Occult Crescent.
+- The EXP panel counts support EXP from real chat messages, including an amount of 1,000 or more and a message with a `(+n%)` bonus. The pattern was checked only against strings rendered by hand from the sheet's macro text.
+- The treasure tracker reads chest counts from the `_WideText` message through `LogMessageHelper` (Taiwan `LogMessage` row 10965). `ReadOnlySeString.ToString()` returns plain text in this Lumina, so the `<num(...)>` substitution may find nothing on every client; whether the counts initialise is an in-game check, not a Taiwan-specific change.
+- The treasure hunt reads the `Treasure` row id at offset `0x30` of a layout instance (`BOCCHI/Modules/Treasure/TreasureHunt.cs`), which the reference fork leaves unchanged.
+- The teleporter's automatic `SelectYesno` confirmation, which keys on `AtkValues[7]` being `-1`, fires only on the intended dialog.
+- Teleports through Lifestream (by `PlaceName` row id), pathing through vnavmesh, and the automator against FATEs and critical engagements.
+
+## Rebase policy
+
+Do not fast-forward `api13` across the API 14 transition `a76a34d`; the base is its first parent, so no newer upstream revision stays on API 13. Review and cherry-pick later upstream fixes individually, only once their API 13 compatibility is shown, and keep the Taiwan EXP pattern above when doing so.

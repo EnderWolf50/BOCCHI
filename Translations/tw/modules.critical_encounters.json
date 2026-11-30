@@ -60,8 +60,8 @@
         "estimated": "預估",
         "tower": {
           "work_in_progress": "此功能仍在開發中。",
-          "spawn_estimate": "兩歧塔出現預估",
-          "register": "兩歧塔報名",
+          "spawn_estimate": "預估兩歧塔出現時間",
+          "register": "兩歧塔報名剩餘時間",
           "critical_encounters_completed": "已完成的緊急遭遇戰",
           "fates_completed": "已完成的 F.A.T.E.",
           "players_on_platform": "平台上的玩家",

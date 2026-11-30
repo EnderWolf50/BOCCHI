@@ -25,10 +25,10 @@
         }
       },
       "command": {
-        "not_near_shard": "你不在簡易魔路附近。",
+        "not_near_shard": "你不在任何魔路傳送點附近。",
         "lifestream_busy": "Lifestream 忙碌中",
-        "no_shard": "找不到簡易魔路",
-        "already_closest": "你已在最近的簡易魔路"
+        "no_shard": "找不到魔路傳送點",
+        "already_closest": "你已在最近的魔路傳送點旁"
       }
     }
   }

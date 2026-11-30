@@ -1,0 +1,29 @@
+{
+  "modules": {
+    "teleporter": {
+      "config": {
+        "title": "傳送設定",
+        "should_mount": {
+          "label": "傳送後乘上坐騎",
+          "tooltip": "傳送後要使用的坐騎。"
+        },
+        "path_to_destination": {
+          "label": "傳送後前往活動地點",
+          "tooltip": "透過 OCH 面板傳送後，使用 vnavmesh 前往下一個活動。"
+        },
+        "return_after_fate": {
+          "label": "F.A.T.E. 結束後返回營地",
+          "tooltip": "完成 F.A.T.E. 後使用亞返回回到調查隊營地。"
+        },
+        "return_after_critical_encounter": {
+          "label": "緊急遭遇戰結束後返回營地",
+          "tooltip": "完成緊急遭遇戰後使用亞返回回到調查隊營地。"
+        },
+        "approach_aetheryte": {
+          "label": "返回後走向魔路",
+          "tooltip": "返回調查隊營地後走到魔路旁。\n* 只在 F.A.T.E. 或緊急遭遇戰結束後透過插件返回時有效。"
+        }
+      }
+    }
+  }
+}

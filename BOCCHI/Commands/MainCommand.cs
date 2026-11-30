@@ -35,7 +35,7 @@ Opens Occult Crescent Helper main ui
 
     private readonly IReadOnlyList<string> languageCodes =
     [
-        "en", "de", "fr", "jp", "uwu",
+        "en", "de", "fr", "jp", "uwu", "tw",
     ];
 
     public override void Execute(string command, string arguments)

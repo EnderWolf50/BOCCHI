@@ -1,0 +1,31 @@
+{
+  "modules": {
+    "buff": {
+      "config": {
+        "title": "增益效果設定",
+        "apply_romeos_ballad": {
+          "label": "施放愛之歌",
+          "tooltip": "施放輔助吟遊詩人的增益效果「愛之歌」"
+        },
+        "apply_enduring_fortitude": {
+          "label": "施放守護之祈禱",
+          "tooltip": "施放輔助騎士的增益效果「守護之祈禱」"
+        },
+        "apply_fleetfooted": {
+          "label": "施放架招疾行",
+          "tooltip": "施放輔助武僧的增益效果「架招疾行」"
+        },
+        "reapply_threshold": {
+          "label": "重新施放門檻",
+          "tooltip": "自動執行時，剩餘時間最短的增益效果低於此分鐘數，就全部重新施放。"
+        }
+      },
+      "panel": {
+        "title": "增益效果",
+        "button": {
+          "tooltip": "依序切換到每個已啟用的增益用輔助職業並使用其增益技能，然後切換回原本的輔助職業。"
+        }
+      }
+    }
+  }
+}

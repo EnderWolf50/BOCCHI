@@ -1,0 +1,45 @@
+{
+  "modules": {
+    "forked_tower": {
+      "config": {
+        "title": "兩歧塔設定",
+        "draw_potential_trap_positions": {
+          "label": "繪製可能的陷阱位置",
+          "tooltip": "繪製範圍內可能出現陷阱的位置。"
+        },
+        "draw_simple_mode": {
+          "label": "簡易繪製模式",
+          "tooltip": "只以外框繪製陷阱"
+        },
+        "draw_outline_for_complex_mode": {
+          "label": "在複雜繪製模式中繪製外框",
+          "tooltip": "使用複雜繪製器時也繪製外框，讓你隔著牆也看得到"
+        },
+        "trap_draw_range": {
+          "label": "陷阱繪製範圍",
+          "tooltip": "以玩家為中心、標示已知可能陷阱位置的半徑（星碼）。"
+        },
+        "trap_draw_color": {
+          "label": "陷阱繪製顏色",
+          "tooltip": "顯示一般陷阱標記的顏色。"
+        },
+        "big_trap_draw_color": {
+          "label": "大型陷阱繪製顏色",
+          "tooltip": "顯示較大或較危險陷阱標記的顏色。"
+        },
+        "draw_small_trap_range": {
+          "label": "繪製小型陷阱的爆炸範圍",
+          "tooltip": "只對已發現的陷阱繪製。範圍仍在確定中。"
+        },
+        "draw_big_trap_range": {
+          "label": "繪製大型陷阱的爆炸範圍",
+          "tooltip": "只對已發現的陷阱繪製。範圍仍在確定中。"
+        },
+        "stop_rendering_complete_groups": {
+          "label": "停止繪製已發現的群組",
+          "tooltip": "不再繪製已完全發現之群組的陷阱位置。此功能仍在開發中。"
+        }
+      }
+    }
+  }
+}

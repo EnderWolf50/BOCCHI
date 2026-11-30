@@ -1,0 +1,64 @@
+{
+  "modules": {
+    "critical_encounters": {
+      "config": {
+        "title": "緊急遭遇戰設定",
+        "track_forked_tower": {
+          "label": "追蹤兩歧塔",
+          "tooltip": "追蹤兩歧塔上次結束的時間"
+        },
+        "log_spawn": {
+          "label": "出現/消失時發送聊天訊息",
+          "tooltip": "緊急遭遇戰出現和消失時發送一則默語訊息"
+        },
+        "alert_all": {
+          "label": "所有緊急遭遇戰都提醒",
+          "tooltip": "任何 F.A.T.E. 出現時播放音效"
+        },
+        "alert_azurite": {
+          "label": "掉落青色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落青色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_verdigris": {
+          "label": "掉落碧色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落碧色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_malachite": {
+          "label": "掉落綠色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落綠色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_realgar": {
+          "label": "掉落橙色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落橙色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_caput_mortuum": {
+          "label": "掉落紫色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落紫色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_orpiment": {
+          "label": "掉落黃色半魂晶的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落黃色半魂晶的緊急遭遇戰出現時播放音效"
+        },
+        "alert_oracle": {
+          "label": "掉落靈魂碎晶：預言士的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落靈魂碎晶：預言士的緊急遭遇戰出現時播放音效"
+        },
+        "alert_berserker": {
+          "label": "掉落靈魂碎晶：狂戰士的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落靈魂碎晶：狂戰士的緊急遭遇戰出現時播放音效"
+        },
+        "alert_ranger": {
+          "label": "掉落靈魂碎晶：獵人的緊急遭遇戰出現時提醒",
+          "tooltip": "掉落靈魂碎晶：獵人的緊急遭遇戰出現時播放音效"
+        }
+      },
+      "panel": {
+        "title": "緊急遭遇戰",
+        "none": "目前沒有進行中的緊急遭遇戰。",
+        "register": "準備中",
+        "warmup": "即將開始",
+        "estimated": "預估"
+      }
+    }
+  }
+}

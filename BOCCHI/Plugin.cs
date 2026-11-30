@@ -48,6 +48,7 @@ public sealed class Plugin : OcelotPlugin
         I18N.LoadAllFromDirectory("en", "Translations/en");
         I18N.LoadAllFromDirectory("jp", "Translations/jp");
         I18N.LoadAllFromDirectory("fr", "Translations/fr");
+        I18N.LoadAllFromDirectory("tw", "Translations/tw");
 #if DALAMUD_CN
         I18N.LoadAllFromDirectory("zh", "Translations/zh");
 #endif
@@ -61,6 +62,8 @@ public sealed class Plugin : OcelotPlugin
             ClientLanguage.French => "fr",
             ClientLanguage.German => "de",
             ClientLanguage.Japanese => "jp",
+            _ when plugin.UiLanguage == "tw" => "tw",
+            ClientLanguage.TraditionalChinese => "tw",
 #if DALAMUD_CN
             ClientLanguage.ChineseSimplified => "zh",
 #endif

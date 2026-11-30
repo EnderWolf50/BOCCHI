@@ -1,0 +1,29 @@
+{
+  "modules": {
+    "carrots": {
+      "panel": {
+        "title": "胡蘿蔔",
+        "none": "附近沒有胡蘿蔔。",
+        "label": "胡蘿蔔",
+        "hunt": {
+          "title": "胡蘿蔔搜尋",
+          "distance_node": "與下一個胡蘿蔔的距離"
+        }
+      },
+      "config": {
+        "title": "胡蘿蔔設定",
+        "draw_line_to_carrots": {
+          "label": "繪製連到胡蘿蔔的線",
+          "tooltip": "從角色位置繪製一條線連到附近的胡蘿蔔。"
+        },
+        "show_hunt_button": {
+          "label": "顯示胡蘿蔔搜尋按鈕"
+        },
+        "repeat_carrot_hunt": {
+          "label": "重複",
+          "tooltip": "抵達最後一個點後重新開始搜尋"
+        }
+      }
+    }
+  }
+}

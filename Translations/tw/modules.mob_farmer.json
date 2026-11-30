@@ -1,0 +1,57 @@
+{
+  "modules": {
+    "mob_farmer": {
+      "config": {
+        "title": "魔物刷怪設定",
+        "mobs": {
+          "label": "魔物",
+          "tooltip": "要刷的魔物"
+        },
+        "consider_special_mobs": {
+          "label": "考慮特殊魔物",
+          "tooltip": "將附近的特殊魔物納入開怪對象與數量計算。這些魔物只在特定時間和天氣出現。"
+        },
+        "max_mob_level": {
+          "label": "魔物等級上限",
+          "tooltip": "要開怪的魔物等級上限，適合用於特殊魔物或等級不一的魔物"
+        },
+        "max_euclidean_distance": {
+          "label": "歐幾里得距離上限",
+          "tooltip": "與魔物的歐幾里得距離超過此值就忽略，在考慮特殊魔物時，可避免一路被引到地圖另一端。"
+        },
+        "min_euclidean_distance_to_return_home": {
+          "label": "返回起點的最小距離",
+          "tooltip": "戰鬥結束後，若與起點的距離超過此值，就會走回去。"
+        },
+        "return_to_start_in_waiting_phase": {
+          "label": "戰鬥結束後返回起點",
+          "tooltip": "起點為按下「開始」時你所站的位置。"
+        },
+        "render_debug_lines": {
+          "label": "繪製除錯線",
+          "tooltip": "對非戰鬥中的有效魔物繪製紅線，對戰鬥中的有效魔物繪製綠線"
+        },
+        "render_debug_lines_while_not_running": {
+          "label": "未執行時也繪製除錯線",
+          "tooltip": "即使魔物刷怪未執行也繪製這些線"
+        },
+        "apply_battle_bell": {
+          "label": "施放戰鬥之鈴",
+          "tooltip": "開怪前施放戰鬥之鈴"
+        },
+        "maximum_battle_bell_wait_time": {
+          "label": "等待戰鬥之鈴的最長時間",
+          "tooltip": "等待戰鬥之鈴冷卻結束的最長時間"
+        },
+        "minimum_mobs_to_start_loop": {
+          "label": "開始所需的最少魔物數",
+          "tooltip": "附近需要有多少隻有效魔物才開始循環"
+        },
+        "minimum_mobs_to_start_fight": {
+          "label": "開打所需的最少魔物數",
+          "tooltip": "要聚集多少隻魔物才停下來與牠們戰鬥。\n 注意：若周圍已沒有非戰鬥中的魔物，無論如何都會開始戰鬥。"
+        }
+      }
+    }
+  }
+}

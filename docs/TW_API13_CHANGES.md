@@ -11,6 +11,7 @@
 ## Changes
 
 - `BOCCHI/Modules/Exp/ExpTracker.cs`: adds a `ClientLanguage.TraditionalChinese` pattern for the support EXP chat message, `獲得了([\d,]+)(?:\(\+\d+%\))?點輔助職業經驗值。`, and strips thousands separators before parsing the amount. The Taiwan runtime reports `TraditionalChinese` (7), which fell through to the English pattern, so EXP per hour stayed at zero. The pattern follows the Taiwan `LogMessage` row 10953, `<if(gnum7,<sheet(ObjStr,gnum7,0)>,gstr2)>的<sheet(MKDSupportJob,lnum1,0)>獲得了<kilo(lnum2,\,)><if([lnum3==0],,\(+<num(lnum3)>%\))>點輔助職業經驗值。`; no other chat row in the Taiwan sheets contains `點輔助職業經驗值`. Other languages capture digits only, so their parsing is unchanged.
+- `Translations/tw/`: Traditional Chinese (Taiwan) interface, the same 21 files and 293 keys as `Translations/en/`, translated from the English; game terms (蜃景幻界新月島, 緊急遭遇戰 and the 15 CE names from `DynamicEvent`, the 13 F.A.T.E. names from `Fate`, 輔助職業, 兩歧塔, 半魂晶, 靈魂碎晶, 亞返回, 魔尋寶, 魔路, 調查隊營地, 星碼) come from the Taiwan sheets. Window titles and Illegal Mode stay English. `BOCCHI/Plugin.cs` `SetupLanguage` loads `tw` and selects it when Dalamud's `UiLanguage` is `tw` (after the French, German and Japanese client branches) or the client is `TraditionalChinese`; other clients keep their branch and still fall back to `en`. `/bocchi language tw` is accepted (`BOCCHI/Commands/MainCommand.cs`). `BOCCHI/BOCCHI.json` `Punchline` and `Description` are written in Chinese in place. Ocelot's own `Experimental` and ban-warning tooltips and the chat messages and panel labels BOCCHI draws without `I18N` stay English.
 
 ## Build and package
 
@@ -46,6 +47,7 @@ Pending in the Taiwan client:
 - The treasure hunt reads the `Treasure` row id at offset `0x30` of a layout instance (`BOCCHI/Modules/Treasure/TreasureHunt.cs`), which the reference fork leaves unchanged.
 - The teleporter's automatic `SelectYesno` confirmation, which keys on `AtkValues[7]` being `-1`, fires only on the intended dialog.
 - Teleports through Lifestream (by `PlaceName` row id), pathing through vnavmesh, and the automator against FATEs and critical engagements.
+- With Dalamud's language set to `tw`, the BOCCHI main and config windows show Chinese, and `/bocchi language en` switches them back to English (and `/bocchi language tw` to Chinese again); check that no label shows a raw key such as `modules.treasure.panel.title`.
 
 ## Rebase policy
 

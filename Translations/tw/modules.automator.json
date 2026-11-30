@@ -1,0 +1,174 @@
+{
+  "modules": {
+    "automator": {
+      "config": {
+        "title": "Illegal Mode",
+        "enabled": {
+          "tooltip": "Illegal Mode 是機器人，除了本區塊以外，它的行動不受你的設定支配。"
+        },
+        "ai_provider": {
+          "label": "AI 提供者",
+          "tooltip": "你使用的機制 AI 提供者"
+        },
+        "toggle_ai_provider": {
+          "label": "切換 AI 提供者",
+          "tooltip": "開始 F.A.T.E./CE 時開啟 AI 提供者\n前往 F.A.T.E./CE 途中關閉 AI 提供者"
+        },
+        "force_target": {
+          "label": "強制選取目標",
+          "tooltip": "確保在 F.A.T.E. 和緊急遭遇戰中始終有選取目標。"
+        },
+        "force_target_central_enemy": {
+          "label": "優先選取最中央的敵人",
+          "tooltip": "嘗試選取群體中間的敵人。"
+        },
+        "engagement_range": {
+          "label": "交戰距離",
+          "tooltip": "與 F.A.T.E. 魔物保持多遠時跳下坐騎，交由你的技能循環/AI 插件接手"
+        },
+        "do_critical_encounters": {
+          "label": "參加緊急遭遇戰",
+          "tooltip": "選擇活動時是否考慮緊急遭遇戰"
+        },
+        "delay_critical_encounters": {
+          "label": "前往緊急遭遇戰前延遲",
+          "tooltip": "前往緊急遭遇戰前加入 10 - 15 秒延遲"
+        },
+        "do_scourge_of_the_mind": {
+          "label": "CE：腦髓愛好者——奪心魔",
+          "tooltip": "切換是否參加緊急遭遇戰「腦髓愛好者——奪心魔」。"
+        },
+        "do_the_black_regiment": {
+          "label": "CE：黑色連隊",
+          "tooltip": "切換是否參加緊急遭遇戰「黑色連隊」。"
+        },
+        "do_the_unbridled": {
+          "label": "CE：憤怒的人造人——新月狂戰士",
+          "tooltip": "切換是否參加緊急遭遇戰「憤怒的人造人——新月狂戰士」。"
+        },
+        "do_crawling_death": {
+          "label": "CE：潛影撕裂者——死亡厲爪",
+          "tooltip": "切換是否參加緊急遭遇戰「潛影撕裂者——死亡厲爪」。"
+        },
+        "do_calamity_bound": {
+          "label": "CE：掙脫封印的大妖異——回廊惡魔",
+          "tooltip": "切換是否參加緊急遭遇戰「掙脫封印的大妖異——回廊惡魔」。"
+        },
+        "do_trial_by_claw": {
+          "label": "CE：擬造使魔——水晶龍",
+          "tooltip": "切換是否參加緊急遭遇戰「擬造使魔——水晶龍」。"
+        },
+        "do_from_times_bygone": {
+          "label": "CE：雙極的造物——神秘土偶",
+          "tooltip": "切換是否參加緊急遭遇戰「雙極的造物——神秘土偶」。"
+        },
+        "do_company_of_stone": {
+          "label": "CE：石製騎士團",
+          "tooltip": "切換是否參加緊急遭遇戰「石製騎士團」。"
+        },
+        "do_shark_attack": {
+          "label": "CE：傳說中的鯊魚——尼姆瓣齒鯊",
+          "tooltip": "切換是否參加緊急遭遇戰「傳說中的鯊魚——尼姆瓣齒鯊」。"
+        },
+        "do_on_the_hunt": {
+          "label": "CE：雙足獅人——躍立獅",
+          "tooltip": "切換是否參加緊急遭遇戰「雙足獅人——躍立獅」。"
+        },
+        "do_with_extreme_prejudice": {
+          "label": "CE：防衛指令",
+          "tooltip": "切換是否參加緊急遭遇戰「防衛指令」。"
+        },
+        "do_noise_complaint": {
+          "label": "CE：厭鳥巨獸——進化加魯拉",
+          "tooltip": "切換是否參加緊急遭遇戰「厭鳥巨獸——進化加魯拉」。"
+        },
+        "do_cursed_concern": {
+          "label": "CE：販賣詛咒的商販——金錢龜",
+          "tooltip": "切換是否參加緊急遭遇戰「販賣詛咒的商販——金錢龜」。"
+        },
+        "do_eternal_watch": {
+          "label": "CE：城塞守衛——復原獅像",
+          "tooltip": "切換是否參加緊急遭遇戰「城塞守衛——復原獅像」。"
+        },
+        "do_flame_of_dusk": {
+          "label": "CE：昏暗妖魂——鬼火苗",
+          "tooltip": "切換是否參加緊急遭遇戰「昏暗妖魂——鬼火苗」。"
+        },
+        "do_fates": {
+          "label": "參加 F.A.T.E.",
+          "tooltip": "選擇活動時是否考慮 F.A.T.E."
+        },
+        "do_rough_waters": {
+          "label": "F.A.T.E.：湧潮海魔——納木",
+          "tooltip": "切換是否參加 F.A.T.E.「湧潮海魔——納木」。"
+        },
+        "do_the_golden_guardian": {
+          "label": "F.A.T.E.：古代怪石——金色石面",
+          "tooltip": "切換是否參加 F.A.T.E.「古代怪石——金色石面」。"
+        },
+        "do_king_of_the_crescent": {
+          "label": "F.A.T.E.：悲鳴收集者——羅普羅斯",
+          "tooltip": "切換是否參加 F.A.T.E.「悲鳴收集者——羅普羅斯」。"
+        },
+        "do_the_winged_terror": {
+          "label": "F.A.T.E.：甲板清掃者——巨大鳥",
+          "tooltip": "切換是否參加 F.A.T.E.「甲板清掃者——巨大鳥」。"
+        },
+        "do_an_unending_duty": {
+          "label": "F.A.T.E.：神罰石獸——西西弗斯",
+          "tooltip": "切換是否參加 F.A.T.E.「神罰石獸——西西弗斯」。"
+        },
+        "do_brain_drain": {
+          "label": "F.A.T.E.：進化的毒鳥——高等魔鳥",
+          "tooltip": "切換是否參加 F.A.T.E.「進化的毒鳥——高等魔鳥」。"
+        },
+        "do_a_delicate_balance": {
+          "label": "F.A.T.E.：濕度獵手——除濕之火",
+          "tooltip": "切換是否參加 F.A.T.E.「濕度獵手——除濕之火」。"
+        },
+        "do_sworn_to_soil": {
+          "label": "F.A.T.E.：土壤守護者——癲泥怪",
+          "tooltip": "切換是否參加 F.A.T.E.「土壤守護者——癲泥怪」。"
+        },
+        "do_a_prying_eye": {
+          "label": "F.A.T.E.：監視之瞳——島嶼監視者",
+          "tooltip": "切換是否參加 F.A.T.E.「監視之瞳——島嶼監視者」。"
+        },
+        "do_fatal_allure": {
+          "label": "F.A.T.E.：美麗的咒殺者——執行者",
+          "tooltip": "切換是否參加 F.A.T.E.「美麗的咒殺者——執行者」。"
+        },
+        "do_serving_darkness": {
+          "label": "F.A.T.E.：凶惡使魔——生命收割者",
+          "tooltip": "切換是否參加 F.A.T.E.「凶惡使魔——生命收割者」。"
+        },
+        "do_persistent_pots": {
+          "label": "F.A.T.E.：幸福的魔法甕",
+          "tooltip": "切換是否參加 F.A.T.E.「幸福的魔法甕」。"
+        },
+        "do_pleading_pots": {
+          "label": "F.A.T.E.：瑟瑟發抖的魔法甕",
+          "tooltip": "切換是否參加 F.A.T.E.「瑟瑟發抖的魔法甕」。"
+        }
+      },
+      "panel": {
+        "title": "Illegal Mode",
+        "activity": {
+          "label": "活動",
+          "none": "無"
+        },
+        "activity_state": {
+          "label": "活動狀態",
+          "none": "等待活動"
+        },
+        "lens": {
+          "title": "BOCCHI Illegal Lens"
+        }
+      },
+      "messages": {
+        "on": "[BOCCHI] Illegal Mode 開啟",
+        "off": "[BOCCHI] Illegal Mode 關閉"
+      }
+    }
+  }
+}

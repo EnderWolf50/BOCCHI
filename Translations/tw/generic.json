@@ -1,0 +1,13 @@
+{
+  "generic": {
+    "label": {
+      "enabled": "啟用",
+      "start": "開始",
+      "stop": "停止",
+      "not_in_zone": "不在蜃景幻界新月島區域內。"
+    },
+    "tooltip": {
+      "illegal_mode_compatible": "此選項與 Illegal Mode 相容，執行時會使用它。"
+    }
+  }
+}

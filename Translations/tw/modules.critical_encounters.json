@@ -13,7 +13,7 @@
         },
         "alert_all": {
           "label": "所有緊急遭遇戰都提醒",
-          "tooltip": "任何 F.A.T.E. 出現時播放音效"
+          "tooltip": "任何緊急遭遇戰出現時播放音效"
         },
         "alert_azurite": {
           "label": "掉落青色半魂晶的緊急遭遇戰出現時提醒",

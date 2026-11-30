@@ -2,7 +2,7 @@
   "modules": {
     "mob_farmer": {
       "config": {
-        "title": "魔物刷怪設定",
+        "title": "刷怪設定",
         "mobs": {
           "label": "魔物",
           "tooltip": "要刷的魔物"
@@ -33,7 +33,7 @@
         },
         "render_debug_lines_while_not_running": {
           "label": "未執行時也繪製除錯線",
-          "tooltip": "即使魔物刷怪未執行也繪製這些線"
+          "tooltip": "即使刷怪功能未執行也繪製這些線"
         },
         "apply_battle_bell": {
           "label": "施放戰鬥之鈴",

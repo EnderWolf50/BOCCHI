@@ -23,6 +23,12 @@
           "label": "Approach aetheryte after returning",
           "tooltip": "Walk to the aetheryte after returning to base camp.\n* Only works when returning via the plugin after a FATE or Critical Encounter."
         }
+      },
+      "command": {
+        "not_near_shard": "You are not near a aethernet shards.",
+        "lifestream_busy": "Lifestream is busy",
+        "no_shard": "No aethernet shard found",
+        "already_closest": "You are already at the closest shard"
       }
     }
   }

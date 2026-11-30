@@ -8,6 +8,10 @@
     },
     "tooltip": {
       "illegal_mode_compatible": "此選項與 Illegal Mode 相容，執行時會使用它。"
+    },
+    "command": {
+      "language_set": "語言已設定為：{code}",
+      "language_usage": "用法：/bocchi language <code>"
     }
   }
 }

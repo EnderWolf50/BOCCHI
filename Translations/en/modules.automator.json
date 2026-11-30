@@ -168,6 +168,10 @@
       "messages": {
         "on": "[BOCCHI] Illegal Mode On",
         "off": "[BOCCHI] Illegal Mode Off"
+      },
+      "window": {
+        "toggle_tooltip": "Toggle Illegal Mode",
+        "not_enabled": "Illegal Mode is not enabled."
       }
     }
   }

@@ -57,7 +57,17 @@
         "none": "目前沒有進行中的緊急遭遇戰。",
         "register": "準備中",
         "warmup": "即將開始",
-        "estimated": "預估"
+        "estimated": "預估",
+        "tower": {
+          "work_in_progress": "此功能仍在開發中。",
+          "spawn_estimate": "兩歧塔出現預估",
+          "register": "兩歧塔報名",
+          "critical_encounters_completed": "已完成的緊急遭遇戰",
+          "fates_completed": "已完成的 F.A.T.E.",
+          "players_on_platform": "平台上的玩家",
+          "players_near_platform": "平台附近的玩家",
+          "includes_you": "包含你的角色"
+        }
       }
     }
   }

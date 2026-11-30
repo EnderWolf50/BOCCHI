@@ -8,6 +8,10 @@
     },
     "tooltip": {
       "illegal_mode_compatible": "This option is compatible with Illegal Mode, It will use it while it runs."
+    },
+    "command": {
+      "language_set": "Language set to: {code}",
+      "language_usage": "Usage: /bocchi language <code>"
     }
   }
 }

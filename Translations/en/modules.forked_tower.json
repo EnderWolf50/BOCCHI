@@ -39,6 +39,11 @@
           "label": "Stop rendering discovered groups",
           "tooltip": "Stop rendering trap locations for fully discovered groups. This feature is a work in progress."
         }
+      },
+      "panel": {
+        "title": "Forked Tower",
+        "tower_id": "Tower ID",
+        "tower_id_tooltip": "This is unique to you."
       }
     }
   }

@@ -23,6 +23,12 @@
           "label": "返回後走向魔路",
           "tooltip": "返回調查隊營地後走到魔路旁。\n* 只在 F.A.T.E. 或緊急遭遇戰結束後透過插件返回時有效。"
         }
+      },
+      "command": {
+        "not_near_shard": "你不在簡易魔路附近。",
+        "lifestream_busy": "Lifestream 忙碌中",
+        "no_shard": "找不到簡易魔路",
+        "already_closest": "你已在最近的簡易魔路"
       }
     }
   }

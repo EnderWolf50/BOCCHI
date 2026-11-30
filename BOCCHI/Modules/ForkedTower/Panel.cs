@@ -13,13 +13,13 @@ public class Panel
             return;
         }
 
-        OcelotUi.Title("Forked Tower:");
+        OcelotUi.Title($"{module.T("panel.title")}:");
         OcelotUi.Indent(() =>
         {
-            var state = OcelotUi.LabelledValue("Tower ID", module.TowerRun.Hash);
+            var state = OcelotUi.LabelledValue(module.T("panel.tower_id"), module.TowerRun.Hash);
             if (state == UiState.Hovered)
             {
-                ImGui.SetTooltip("This is unique to you.");
+                ImGui.SetTooltip(module.T("panel.tower_id_tooltip"));
             }
         });
     }

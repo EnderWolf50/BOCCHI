@@ -113,27 +113,27 @@ public class Panel
             return;
         }
 
-        OcelotUi.Error("This feature is a work in progress.");
+        OcelotUi.Error(module.T("panel.tower.work_in_progress"));
 
         if (ev.State == DynamicEventState.Inactive)
         {
             ImGui.TextUnformatted($"{ev.Name}:");
 
             var time = module.Tracker.TowerTimer.GetTimeToForkedTowerSpawn(ev.State);
-            OcelotUi.Indent(() => { OcelotUi.LabelledValue("Forked Tower Spawn Estimate", $"{time:mm\\:ss}"); });
+            OcelotUi.Indent(() => { OcelotUi.LabelledValue(module.T("panel.tower.spawn_estimate"), $"{time:mm\\:ss}"); });
         }
         else
         {
             ImGui.TextUnformatted($"{ev.Name}:");
 
             var time = module.Tracker.TowerTimer.GetTimeRemainingToRegister(ev.State);
-            OcelotUi.Indent(() => { OcelotUi.LabelledValue("Forked Tower Register", $"{time:mm\\:ss}"); });
+            OcelotUi.Indent(() => { OcelotUi.LabelledValue(module.T("panel.tower.register"), $"{time:mm\\:ss}"); });
         }
 
         OcelotUi.Indent(32, () =>
         {
-            OcelotUi.LabelledValue("Critical Encounters completed", module.Tracker.TowerTimer.CriticalEncountersCompleted);
-            OcelotUi.LabelledValue("Fates completed", module.Tracker.TowerTimer.FatesCompleted);
+            OcelotUi.LabelledValue(module.T("panel.tower.critical_encounters_completed"), module.Tracker.TowerTimer.CriticalEncountersCompleted);
+            OcelotUi.LabelledValue(module.T("panel.tower.fates_completed"), module.Tracker.TowerTimer.FatesCompleted);
         });
 
 
@@ -144,16 +144,16 @@ public class Panel
 
         OcelotUi.Indent(() =>
         {
-            OcelotUi.LabelledValue("Players on Platform", TowerHelper.GetPlayersInTowerZone(TowerHelper.TowerType.Blood));
+            OcelotUi.LabelledValue(module.T("panel.tower.players_on_platform"), TowerHelper.GetPlayersInTowerZone(TowerHelper.TowerType.Blood));
             if (ImGui.IsItemHovered())
             {
-                ImGui.SetTooltip("This includes your character");
+                ImGui.SetTooltip(module.T("panel.tower.includes_you"));
             }
 
-            OcelotUi.LabelledValue("Players near Platform", TowerHelper.GetPlayersNearTowerZone(TowerHelper.TowerType.Blood));
+            OcelotUi.LabelledValue(module.T("panel.tower.players_near_platform"), TowerHelper.GetPlayersNearTowerZone(TowerHelper.TowerType.Blood));
             if (ImGui.IsItemHovered())
             {
-                ImGui.SetTooltip("This includes your character");
+                ImGui.SetTooltip(module.T("panel.tower.includes_you"));
             }
         });
     }

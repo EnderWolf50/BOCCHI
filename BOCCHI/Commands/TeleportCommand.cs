@@ -5,6 +5,7 @@ using BOCCHI.Modules.CriticalEncounters;
 using BOCCHI.Modules.Fates;
 using ECommons.DalamudServices;
 using FFXIVClientStructs.FFXIV.Client.Game.InstanceContent;
+using Ocelot;
 using Ocelot.Commands;
 using Ocelot.IPC;
 using Ocelot.Modules;
@@ -29,14 +30,14 @@ public class TeleportCommand(Plugin plugin) : OcelotCommand
     {
         if (ZoneData.GetNearbyAethernetShards().Count <= 0)
         {
-            Svc.Chat.Print("You are not near a aethernet shards.");
+            Svc.Chat.Print(I18N.T("modules.teleporter.command.not_near_shard"));
             return;
         }
 
         var lifestream = plugin.IPC.GetSubscriber<Lifestream>();
         if (!lifestream.IsReady() || lifestream.IsBusy())
         {
-            Svc.Chat.Print("Lifestream is busy");
+            Svc.Chat.Print(I18N.T("modules.teleporter.command.lifestream_busy"));
             return;
         }
 
@@ -65,13 +66,13 @@ public class TeleportCommand(Plugin plugin) : OcelotCommand
 
         if (shard == null)
         {
-            Svc.Chat.Print("No aethernet shard found");
+            Svc.Chat.Print(I18N.T("modules.teleporter.command.no_shard"));
             return;
         }
 
         if (ZoneData.IsNearAethernetShard((Aethernet)shard))
         {
-            Svc.Chat.Print("You are already at the closest shard");
+            Svc.Chat.Print(I18N.T("modules.teleporter.command.already_closest"));
             return;
         }
 

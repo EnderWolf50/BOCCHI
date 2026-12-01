@@ -1,4 +1,5 @@
 using System.Linq;
+using BOCCHI.Modules.MobFarmer.States;
 using Dalamud.Bindings.ImGui;
 using Ocelot;
 using Ocelot.Ui;
@@ -19,11 +20,21 @@ public class Panel
 
             if (module.Farmer.Running)
             {
-                OcelotUi.LabelledValue(module.T("panel.phase"), module.Farmer.StateMachine.State);
+                OcelotUi.LabelledValue(module.T("panel.phase"), PhaseLabel(module, module.Farmer.StateMachine.State));
             }
 
             OcelotUi.LabelledValue(module.T("panel.not_engaged"), module.Scanner.NotInCombat.Count());
             OcelotUi.LabelledValue(module.T("panel.engaged"), module.Scanner.InCombat.Count());
         });
     }
+
+    private static string PhaseLabel(MobFarmerModule module, FarmerPhase phase) => phase switch
+    {
+        FarmerPhase.Waiting => module.T("panel.phases.waiting"),
+        FarmerPhase.Buffing => module.T("panel.phases.buffing"),
+        FarmerPhase.Gathering => module.T("panel.phases.gathering"),
+        FarmerPhase.Stacking => module.T("panel.phases.stacking"),
+        FarmerPhase.Fighting => module.T("panel.phases.fighting"),
+        _ => phase.ToString(),
+    };
 }

@@ -55,6 +55,13 @@
       "panel": {
         "title": "Mob Farmer",
         "phase": "Phase",
+        "phases": {
+          "waiting": "Waiting",
+          "buffing": "Buffing",
+          "gathering": "Gathering",
+          "stacking": "Stacking",
+          "fighting": "Fighting"
+        },
         "not_engaged": "Not Engaged",
         "engaged": "Engaged"
       }

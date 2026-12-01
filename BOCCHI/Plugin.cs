@@ -57,18 +57,18 @@ public sealed class Plugin : OcelotPlugin
         I18N.LoadFromFile("de", "Translations/de.json");
         I18N.LoadFromFile("uwu", "Translations/uwu.json");
 
-        var lang = Svc.ClientState.ClientLanguage switch
-        {
-            ClientLanguage.French => "fr",
-            ClientLanguage.German => "de",
-            ClientLanguage.Japanese => "jp",
-            _ when plugin.UiLanguage == "tw" => "tw",
-            ClientLanguage.TraditionalChinese => "tw",
+        var lang = plugin.UiLanguage == "tw"
+            ? "tw"
+            : Svc.ClientState.ClientLanguage switch
+            {
+                ClientLanguage.French => "fr",
+                ClientLanguage.German => "de",
+                ClientLanguage.Japanese => "jp",
 #if DALAMUD_CN
-            ClientLanguage.ChineseSimplified => "zh",
+                ClientLanguage.ChineseSimplified => "zh",
 #endif
-            _ => "en",
-        };
+                _ => "en",
+            };
 
         I18N.SetLanguage(lang);
 

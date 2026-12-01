@@ -55,6 +55,13 @@
       "panel": {
         "title": "刷怪",
         "phase": "階段",
+        "phases": {
+          "waiting": "等待中",
+          "buffing": "施放增益中",
+          "gathering": "引怪中",
+          "stacking": "聚怪中",
+          "fighting": "戰鬥中"
+        },
         "not_engaged": "未交戰",
         "engaged": "交戰中"
       }

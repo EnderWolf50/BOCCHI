@@ -11,7 +11,11 @@
     },
     "command": {
       "language_set": "Language set to: {code}",
-      "language_usage": "Usage: /bocchi language <code>"
+      "language_usage": "Usage: /bocchi language <code>",
+      "main_description": "Opens Occult Crescent Helper main ui\n - /bocchi : Opens the main ui\n - /bocchi config : opens the config ui\n - /bocchi cfg : opens the config ui\n--------------------------------",
+      "config_description": "Opens Occult Crescent Helper config ui\n - /bocchicfg : Opens the config ui\n--------------------------------",
+      "cmd_description": "Utility command.\n - Flag commands clear active flag before trying to place a new one\n   - /bocchicmd flag-active-ce (Place a flag marker on the current Critical Engagement)\n   - /bocchicmd flag-active-fate (Place a flag marker on a current Fate)\n   - /bocchicmd flag-active-non-pot-fate (Place a flag marker on a current fate that isn't a pot fate)\n--------------------------------",
+      "illegal_description": "Manage och automator/illegal mode.\n - /bocchiillegal (Toggles the automator lens window)\n - /bocchiillegal on (Enables illegal mode (Automation))\n - /bocchiillegal off (Disables illegal mode (Automation))\n - /bocchiillegal toggle (Toggles illegal mode (Automation))\n--------------------------------"
     }
   }
 }

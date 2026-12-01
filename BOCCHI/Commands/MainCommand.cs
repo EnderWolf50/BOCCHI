@@ -19,13 +19,7 @@ public class MainCommand(Plugin plugin) : OcelotCommand
 
     protected override string Description
     {
-        get => @"
-Opens Occult Crescent Helper main ui
- - /bocchi : Opens the main ui
- - /bocchi config : opens the config ui
- - /bocchi cfg : opens the config ui
---------------------------------
-".Trim();
+        get => I18N.T("generic.command.main_description");
     }
 
     protected override IReadOnlyList<string> Aliases

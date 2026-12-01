@@ -5,6 +5,7 @@ using BOCCHI.Modules.Fates;
 using ECommons.DalamudServices;
 using FFXIVClientStructs.FFXIV.Client.Game.InstanceContent;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
+using Ocelot;
 using Ocelot.Commands;
 using Ocelot.Modules;
 
@@ -20,14 +21,7 @@ public class OCHCmdCommand(Plugin plugin) : OcelotCommand
 
     protected override string Description
     {
-        get => @"
-Utility command.
- - Flag commands clear active flag before trying to place a new one
-   - /bocchicmd flag-active-ce (Place a flag marker on the current Critical Engagement)
-   - /bocchicmd flag-active-fate (Place a flag marker on a current Fate)
-   - /bocchicmd flag-active-non-pot-fate (Place a flag marker on a current fate that isn't a pot fate)
---------------------------------
-".Trim();
+        get => I18N.T("generic.command.cmd_description");
     }
 
     protected override IReadOnlyList<string> Aliases

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Ocelot;
 using Ocelot.Commands;
 using Ocelot.Modules;
 
@@ -14,11 +15,7 @@ public class ConfigCommand(Plugin plugin) : OcelotCommand
 
     protected override string Description
     {
-        get => @"
-Opens Occult Crescent Helper config ui
- - /bocchicfg : Opens the config ui
---------------------------------
-".Trim();
+        get => I18N.T("generic.command.config_description");
     }
 
     protected override IReadOnlyList<string> Aliases

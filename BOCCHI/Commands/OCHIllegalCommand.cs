@@ -6,6 +6,7 @@ using BOCCHI.Modules.Fates;
 using ECommons.DalamudServices;
 using FFXIVClientStructs.FFXIV.Client.Game.InstanceContent;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
+using Ocelot;
 using Ocelot.Commands;
 using Ocelot.Modules;
 
@@ -21,14 +22,7 @@ public class OCHIllegalCommand(Plugin plugin) : OcelotCommand
 
     protected override string Description
     {
-        get => @"
-Manage och automator/illegal mode.
- - /bocchiillegal (Toggles the automator lens window)
- - /bocchiillegal on (Enables illegal mode (Automation))
- - /bocchiillegal off (Disables illegal mode (Automation))
- - /bocchiillegal toggle (Toggles illegal mode (Automation))
---------------------------------
-".Trim();
+        get => I18N.T("generic.command.illegal_description");
     }
 
     protected override IReadOnlyList<string> Aliases

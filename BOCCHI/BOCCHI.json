@@ -3,7 +3,7 @@
     "Name": "Better Occult Crescent & Chest Helper Interface",
     "InternalName": "BOCCHI",
     "Punchline": "BOCCHI 讓你的蜃景幻界新月島體驗更順暢。",
-    "Description": "BOCCHI 讓你的蜃景幻界新月島體驗更順暢。\n- 不用再做那些煩人的「走路」或「找寶箱」，那是魯蛇才做的事。\n- 一個可愛的小 F.A.T.E. 與 CE 面板，會告訴你它給什麼報酬，還能幫你自動尋路過去，哇喔。\n- 超級違法的「illegal mode」，給寧願去外面摸摸草、或去玩內容有價值的遊戲的你。",
+    "Description": "BOCCHI 讓你的蜃景幻界新月島體驗更順暢。\n- 不用再做那些煩人的「走路」或「找寶箱」，那是魯蛇才做的事。\n- 一個可愛的小 F.A.T.E. 與 CE 面板，會告訴你它給什麼報酬，還能幫你自動尋路過去，哇喔。\n- 超級違法的「違法模式」，給寧願去外面摸摸草、或去玩內容有價值的遊戲的你。",
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,

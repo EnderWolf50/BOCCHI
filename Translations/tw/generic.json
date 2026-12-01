@@ -7,7 +7,7 @@
       "not_in_zone": "不在蜃景幻界新月島區域內。"
     },
     "tooltip": {
-      "illegal_mode_compatible": "此選項與 Illegal Mode 相容，執行時會使用它。"
+      "illegal_mode_compatible": "此選項與違法模式相容，執行時會使用它。"
     },
     "command": {
       "language_set": "語言已設定為：{code}",
@@ -15,7 +15,7 @@
       "main_description": "開啟 Occult Crescent Helper 主介面\n - /bocchi：開啟主介面\n - /bocchi config：開啟設定介面\n - /bocchi cfg：開啟設定介面\n--------------------------------",
       "config_description": "開啟 Occult Crescent Helper 設定介面\n - /bocchicfg：開啟設定介面\n--------------------------------",
       "cmd_description": "工具指令。\n - 旗標指令會先清除目前的旗標，再嘗試放置新的旗標\n   - /bocchicmd flag-active-ce（在目前的緊急遭遇戰上放置旗標）\n   - /bocchicmd flag-active-fate（在目前的 F.A.T.E. 上放置旗標）\n   - /bocchicmd flag-active-non-pot-fate（在目前不是魔法甕 F.A.T.E. 的 F.A.T.E. 上放置旗標）\n--------------------------------",
-      "illegal_description": "管理 och automator／illegal mode。\n - /bocchiillegal（切換 automator lens 視窗）\n - /bocchiillegal on（啟用 illegal mode（自動化））\n - /bocchiillegal off（停用 illegal mode（自動化））\n - /bocchiillegal toggle（切換 illegal mode（自動化））\n--------------------------------"
+      "illegal_description": "管理 och automator／違法模式。\n - /bocchiillegal（切換 automator lens 視窗）\n - /bocchiillegal on（啟用違法模式（自動化））\n - /bocchiillegal off（停用違法模式（自動化））\n - /bocchiillegal toggle（切換違法模式（自動化））\n--------------------------------"
     }
   }
 }

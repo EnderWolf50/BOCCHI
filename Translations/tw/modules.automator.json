@@ -2,9 +2,9 @@
   "modules": {
     "automator": {
       "config": {
-        "title": "Illegal Mode",
+        "title": "違法模式",
         "enabled": {
-          "tooltip": "Illegal Mode 是機器人，除了本區塊以外，它的行動不受你的設定支配。"
+          "tooltip": "違法模式是機器人，除了本區塊以外，它的行動不受你的設定支配。"
         },
         "ai_provider": {
           "label": "AI 提供者",
@@ -152,7 +152,7 @@
         }
       },
       "panel": {
-        "title": "Illegal Mode",
+        "title": "違法模式",
         "activity": {
           "label": "活動",
           "none": "無"
@@ -166,12 +166,12 @@
         }
       },
       "messages": {
-        "on": "[BOCCHI] Illegal Mode 開啟",
-        "off": "[BOCCHI] Illegal Mode 關閉"
+        "on": "[BOCCHI] 違法模式開啟",
+        "off": "[BOCCHI] 違法模式關閉"
       },
       "window": {
-        "toggle_tooltip": "切換 Illegal Mode",
-        "not_enabled": "Illegal Mode 未啟用。"
+        "toggle_tooltip": "切換違法模式",
+        "not_enabled": "違法模式未啟用。"
       }
     }
   }

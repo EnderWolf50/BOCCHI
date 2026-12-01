@@ -5,7 +5,7 @@
       "buttons": {
         "toggle_config": "切換設定視窗",
         "emergency_stop": "緊急停止",
-        "toggle_illegal_mode": "切換 Illegal Mode"
+        "toggle_illegal_mode": "切換違法模式"
       }
     }
   }
